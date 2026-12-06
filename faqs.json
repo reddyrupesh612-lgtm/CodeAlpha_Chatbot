@@ -1,0 +1,64 @@
+{
+  "faqs": [
+    {
+      "question": "What is Artificial Intelligence?",
+      "answer": "Artificial Intelligence is a technology that enables machines to perform tasks that normally require human intelligence."
+    },
+    {
+      "question": "What is Machine Learning?",
+      "answer": "Machine Learning allows computers to learn from data and improve their performance."
+    },
+    {
+      "question": "What is Python?",
+      "answer": "Python is a popular programming language used in web development, automation, AI and data science."
+    },
+    {
+      "question": "What is Deep Learning?",
+      "answer": "Deep Learning is a part of machine learning that uses neural networks to learn complex patterns."
+    },
+    {
+      "question": "What is NLP?",
+      "answer": "NLP stands for Natural Language Processing. It helps computers understand and process human language."
+    },
+    {
+      "question": "What is a chatbot?",
+      "answer": "A chatbot is a software application that communicates with users and provides automated responses."
+    },
+    {
+      "question": "What is Streamlit?",
+      "answer": "Streamlit is a Python framework used to create interactive web applications."
+    },
+    {
+      "question": "What is NLTK?",
+      "answer": "NLTK is a Python library used for natural language processing and text analysis."
+    },
+    {
+      "question": "What is Scikit-learn?",
+      "answer": "Scikit-learn is a Python library used for machine learning tasks."
+    },
+    {
+      "question": "Who developed Python?",
+      "answer": "Python was developed by Guido van Rossum."
+    },
+    {
+      "question": "What is Data Science?",
+      "answer": "Data Science involves collecting, analyzing and interpreting data to discover useful information."
+    },
+    {
+      "question": "What is supervised learning?",
+      "answer": "Supervised learning trains a machine learning model using labeled data."
+    },
+    {
+      "question": "What is unsupervised learning?",
+      "answer": "Unsupervised learning finds patterns in data without labeled answers."
+    },
+    {
+      "question": "What is this chatbot project?",
+      "answer": "This FAQ chatbot uses Natural Language Processing and similarity matching to answer frequently asked questions."
+    },
+    {
+      "question": "What is Artificial Intelligence used for?",
+      "answer": "Artificial Intelligence is used in healthcare, education, robotics, automation and many other fields."
+    }
+  ]
+}
